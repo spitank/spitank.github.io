@@ -1,0 +1,6 @@
+{
+  "name": "Lapis — Editor Paralaks 2.5D",
+  "description": "Editor paralaks 2.5D multi-layer mandiri dalam satu file HTML dengan dukungan PNG transparan, PDF multi-halaman, preset gerakan kamera, pratinjau video, dan ekspor MP4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
